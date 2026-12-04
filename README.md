@@ -6,9 +6,9 @@
 
 ## 📊 About Me
 
-BI Analyst with 4+ years of experience building data-driven solutions. Specialized in **business intelligence**, **data analytics**, **ETL pipelines**, and **DWH/DLH architecture**. 
+BI analyst focused on dashboard design, data visualization, and reporting automation. I work with SQL, Python, ETL pipelines, and data warehouses.
 
-I help companies transform raw data into actionable insights using modern analytics tools and frameworks.
+My [BI Dashboard Portfolio](https://kotovmaximy.github.io/bi-dashboard-portfolio/) features designs recreated with synthetic data, including a before-and-after redesign of a submission workflow.
 
 ## 🛠️ Tech Stack
 
